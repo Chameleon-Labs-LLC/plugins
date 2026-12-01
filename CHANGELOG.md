@@ -4,6 +4,10 @@ Marketplace releases, newest first. Versions track `metadata.version` in
 `.claude-plugin/marketplace.json`; individual plugins version independently in
 their own `plugin.json`.
 
+## 0.6.1 — 2026-12-01
+
+- scan-source plugin version 0.3.0, so installed copies pick up the agent-quarantine release.
+
 ## 0.6.0 — 2026-11-26
 
 - scan-source now moves a scanned repo's agent instruction files (`CLAUDE.md`, `AGENTS.md`, `.claude/`, `.mcp.json` and the other agent CLIs' files) into `<repo>/.agent-quarantine/` so no agent loads them, and reports the hooks, MCP servers and shell lines they hold.
